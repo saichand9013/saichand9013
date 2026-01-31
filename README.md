@@ -1,16 +1,34 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yourusername/yourusername/main/coding.png" width="200"/>
+</p>
 
-<!--
-**saichand9013/saichand9013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hello, I'm Saichand Banoth</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Data Scientist | ML/DL | GenAI | Agentic ai</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ My Expert Tech Stack
+
+- Languages: Python, SQL, C  
+- ML & AI: Machine Learning, Deep Learning, GenAI, LLMs  
+- LLM Frameworks: LangChain, Hugging Face  
+- RAG & Search: FAISS, ChromaDB  
+- Data Analysis: Pandas, NumPy, EDA  
+- Computer Vision: OpenCV, YOLO  
+- Web & Apps: Streamlit, Gradio  
+- Cloud & MLOps: Docker, CI/CD, Azure
+
+## 📣 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sairathod9013/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40"/>
+  </a>
+  <a href="https://github.com/saichand9013">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+  </a>
+  <a href="mailto:saichand9013@gmail.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" width="40"/>
+  </a>
+</p>
